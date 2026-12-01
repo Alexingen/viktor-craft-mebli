@@ -1,0 +1,19 @@
+{
+  "name": "VIKTOR Craft · Меблі",
+  "short_name": "VIKTOR Craft",
+  "description": "Інструмент меблевої майстерні VIKTOR Craft · Меблі: прорахунок, розкрій, фурнітура та комерційні пропозиції",
+  "lang": "uk",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#1e3a8a",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
