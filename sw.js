@@ -1,4 +1,4 @@
-const CACHE_NAME = 'viktor-craft-cache-v4';
+const CACHE_NAME = 'viktor-craft-cache-v5';
 const APP_SHELL = ['./', './index.html', './manifest.webmanifest', './icon.svg'];
 
 self.addEventListener('install', (event) => {
